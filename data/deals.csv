@@ -1,0 +1,396 @@
+deal_id,customer_id,owner,product_line,contract_value_usd,status,stage,created_date,closed_date,expected_close_date,loss_reason
+D0001,C004,K. Adewale,Product,12000.0,Won,Closed Won,2024-12-04,2024-12-19,2024-12-19,
+D0002,C018,A. Bello,Product,183600.0,Won,Closed Won,2025-03-01,2025-06-16,2025-06-16,
+D0003,C060,F. Okoro,Product,24400.0,Won,Closed Won,2024-12-02,2024-12-18,2024-12-18,
+D0004,C016,D. Mensah,Product,70000.0,Won,Closed Won,2024-10-21,2024-12-17,2024-12-17,
+D0005,C009,F. Okoro,Subscription,9600.0,Won,Closed Won,2024-12-02,2024-12-16,2024-12-16,
+D0006,C029,H. Musa,Subscription,47200.0,Won,Closed Won,2025-02-18,2025-03-24,2025-03-24,
+D0007,C036,H. Musa,Subscription,102300.0,Won,Closed Won,2024-07-22,2024-10-13,2024-10-13,
+D0008,C058,C. Eze,Subscription,194500.0,Won,Closed Won,2025-06-15,2025-10-21,2025-10-21,
+D0009,C024,D. Mensah,Product,31200.0,Won,Closed Won,2024-09-30,2024-11-05,2024-11-05,
+D0010,C010,K. Adewale,Product,10200.0,Won,Closed Won,2024-09-19,2024-10-10,2024-10-10,
+D0011,C040,F. Okoro,Product,31300.0,Won,Closed Won,2025-06-06,2025-06-19,2025-06-19,
+D0012,C049,F. Okoro,Subscription,25000.0,Won,Closed Won,2024-08-17,2024-10-24,2024-10-24,
+D0013,C030,H. Musa,Services,257400.0,Won,Closed Won,2025-03-17,2025-07-07,2025-07-07,
+D0014,C056,K. Adewale,Product,41600.0,Won,Closed Won,2024-10-26,2024-12-05,2024-12-05,
+D0015,C060,C. Eze,Subscription,13600.0,Won,Closed Won,2024-11-26,2024-12-31,2024-12-31,
+D0016,C012,A. Bello,Product,4000.0,Won,Closed Won,2024-12-17,2025-01-10,2025-01-10,
+D0017,C051,K. Adewale,Services,7700.0,Won,Closed Won,2024-11-12,2024-11-30,2024-11-30,
+D0018,C052,F. Okoro,Product,137600.0,Won,Closed Won,2025-06-21,2025-09-17,2025-09-17,
+D0019,C009,D. Mensah,Subscription,12100.0,Won,Closed Won,2025-04-13,2025-05-10,2025-05-10,
+D0020,C052,F. Okoro,Subscription,115000.0,Won,Closed Won,2025-04-24,2025-07-07,2025-07-07,
+D0021,C038,D. Mensah,Subscription,123900.0,Won,Closed Won,2025-04-29,2025-06-20,2025-06-20,
+D0022,C004,C. Eze,Subscription,13700.0,Won,Closed Won,2025-03-24,2025-04-28,2025-04-28,
+D0023,C018,H. Musa,Services,266800.0,Won,Closed Won,2025-02-10,2025-05-15,2025-05-15,
+D0024,C052,H. Musa,Product,238700.0,Won,Closed Won,2024-12-15,2025-03-01,2025-03-01,
+D0025,C042,A. Bello,Services,58000.0,Won,Closed Won,2024-08-27,2024-11-23,2024-11-23,
+D0026,C022,H. Musa,Subscription,12200.0,Won,Closed Won,2025-09-30,2025-10-29,2025-10-29,
+D0027,C028,C. Eze,Subscription,8700.0,Won,Closed Won,2024-09-24,2024-10-15,2024-10-15,
+D0028,C053,K. Adewale,Services,24900.0,Won,Closed Won,2025-04-20,2025-05-07,2025-05-07,
+D0029,C023,A. Bello,Subscription,109200.0,Won,Closed Won,2024-11-05,2025-02-13,2025-02-13,
+D0030,C026,D. Mensah,Services,61200.0,Won,Closed Won,2024-09-25,2024-11-05,2024-11-05,
+D0031,C024,F. Okoro,Subscription,7700.0,Won,Closed Won,2025-08-11,2025-08-31,2025-08-31,
+D0032,C050,K. Adewale,Product,15400.0,Won,Closed Won,2025-04-16,2025-05-10,2025-05-10,
+D0033,C033,D. Mensah,Subscription,25500.0,Won,Closed Won,2025-08-17,2025-08-30,2025-08-30,
+D0034,C023,H. Musa,Product,278100.0,Won,Closed Won,2025-04-12,2025-08-13,2025-08-13,
+D0035,C056,C. Eze,Product,72300.0,Won,Closed Won,2024-10-04,2024-12-16,2024-12-16,
+D0036,C017,D. Mensah,Services,127600.0,Won,Closed Won,2024-10-18,2024-12-30,2024-12-30,
+D0037,C043,H. Musa,Subscription,12500.0,Won,Closed Won,2025-04-12,2025-04-26,2025-04-26,
+D0038,C047,A. Bello,Subscription,51400.0,Won,Closed Won,2025-05-01,2025-06-03,2025-06-03,
+D0039,C055,H. Musa,Subscription,13600.0,Won,Closed Won,2025-06-17,2025-08-01,2025-08-01,
+D0040,C059,F. Okoro,Services,60700.0,Won,Closed Won,2025-05-03,2025-06-22,2025-06-22,
+D0041,C028,K. Adewale,Subscription,15300.0,Won,Closed Won,2025-01-06,2025-01-18,2025-01-18,
+D0042,C014,K. Adewale,Subscription,223600.0,Won,Closed Won,2025-01-25,2025-05-17,2025-05-17,
+D0043,C048,C. Eze,Subscription,8000.0,Won,Closed Won,2024-09-28,2024-10-25,2024-10-25,
+D0044,C011,F. Okoro,Subscription,200200.0,Won,Closed Won,2025-04-19,2025-06-30,2025-06-30,
+D0045,C049,C. Eze,Services,77500.0,Won,Closed Won,2024-10-27,2025-01-06,2025-01-06,
+D0046,C035,C. Eze,Product,10800.0,Won,Closed Won,2025-01-09,2025-02-03,2025-02-03,
+D0047,C031,F. Okoro,Services,18300.0,Won,Closed Won,2025-01-03,2025-01-29,2025-01-29,
+D0048,C004,D. Mensah,Product,12900.0,Won,Closed Won,2024-11-12,2024-12-25,2024-12-25,
+D0049,C040,D. Mensah,Product,17700.0,Won,Closed Won,2025-11-02,2025-11-28,2025-11-28,
+D0050,C023,K. Adewale,Product,105100.0,Won,Closed Won,2025-05-25,2025-08-14,2025-08-14,
+D0051,C059,C. Eze,Product,49200.0,Won,Closed Won,2024-12-07,2025-01-18,2025-01-18,
+D0052,C026,A. Bello,Services,36200.0,Won,Closed Won,2025-03-07,2025-05-18,2025-05-18,
+D0053,C055,C. Eze,Services,39700.0,Won,Closed Won,2025-05-29,2025-06-15,2025-06-15,
+D0054,C036,K. Adewale,Subscription,82100.0,Won,Closed Won,2024-09-14,2024-11-12,2024-11-12,
+D0055,C022,F. Okoro,Subscription,12400.0,Won,Closed Won,2025-09-28,2025-10-19,2025-10-19,
+D0056,C042,D. Mensah,Subscription,45500.0,Won,Closed Won,2024-08-18,2024-11-06,2024-11-06,
+D0057,C043,C. Eze,Services,5100.0,Won,Closed Won,2024-10-01,2024-10-13,2024-10-13,
+D0058,C048,F. Okoro,Services,14800.0,Won,Closed Won,2024-10-02,2024-10-14,2024-10-14,
+D0059,C023,C. Eze,Subscription,290800.0,Won,Closed Won,2024-12-15,2025-05-05,2025-05-05,
+D0060,C025,K. Adewale,Subscription,23500.0,Won,Closed Won,2025-07-28,2025-08-23,2025-08-23,
+D0061,C015,C. Eze,Product,10800.0,Won,Closed Won,2024-09-22,2024-10-21,2024-10-21,
+D0062,C005,A. Bello,Subscription,209900.0,Won,Closed Won,2025-08-14,2025-11-20,2025-11-20,
+D0063,C031,F. Okoro,Product,8800.0,Won,Closed Won,2025-01-03,2025-02-14,2025-02-14,
+D0064,C005,H. Musa,Product,98900.0,Won,Closed Won,2025-07-28,2025-11-06,2025-11-06,
+D0065,C032,H. Musa,Product,23100.0,Won,Closed Won,2025-05-12,2025-05-30,2025-05-30,
+D0066,C027,D. Mensah,Services,23300.0,Won,Closed Won,2025-07-22,2025-08-15,2025-08-15,
+D0067,C047,D. Mensah,Services,99700.0,Won,Closed Won,2025-03-29,2025-06-20,2025-06-20,
+D0068,C005,A. Bello,Services,116400.0,Won,Closed Won,2024-12-22,2025-02-21,2025-02-21,
+D0069,C012,H. Musa,Subscription,13100.0,Won,Closed Won,2025-03-05,2025-04-07,2025-04-07,
+D0070,C035,D. Mensah,Subscription,16600.0,Won,Closed Won,2025-07-15,2025-08-07,2025-08-07,
+D0071,C007,K. Adewale,Subscription,51600.0,Won,Closed Won,2024-08-22,2024-10-30,2024-10-30,
+D0072,C029,C. Eze,Subscription,75700.0,Won,Closed Won,2025-03-14,2025-05-14,2025-05-14,
+D0073,C017,F. Okoro,Product,60100.0,Won,Closed Won,2024-11-30,2025-02-10,2025-02-10,
+D0074,C027,A. Bello,Product,15800.0,Won,Closed Won,2025-06-13,2025-07-07,2025-07-07,
+D0075,C002,F. Okoro,Subscription,14700.0,Won,Closed Won,2024-12-21,2025-01-08,2025-01-08,
+D0076,C004,D. Mensah,Services,26900.0,Won,Closed Won,2024-12-01,2024-12-22,2024-12-22,
+D0077,C021,H. Musa,Services,10300.0,Won,Closed Won,2025-02-17,2025-03-06,2025-03-06,
+D0078,C029,A. Bello,Product,181100.0,Won,Closed Won,2024-12-23,2025-03-14,2025-03-14,
+D0079,C024,D. Mensah,Services,33500.0,Won,Closed Won,2025-02-25,2025-03-14,2025-03-14,
+D0080,C056,A. Bello,Subscription,28800.0,Won,Closed Won,2024-12-06,2025-01-07,2025-01-07,
+D0081,C046,H. Musa,Services,136500.0,Won,Closed Won,2025-06-17,2025-09-10,2025-09-10,
+D0082,C022,H. Musa,Product,21100.0,Won,Closed Won,2025-10-01,2025-10-25,2025-10-25,
+D0083,C031,F. Okoro,Subscription,16000.0,Won,Closed Won,2024-12-21,2025-01-27,2025-01-27,
+D0084,C019,C. Eze,Subscription,43000.0,Won,Closed Won,2024-07-27,2024-10-05,2024-10-05,
+D0085,C038,F. Okoro,Services,40700.0,Won,Closed Won,2024-12-26,2025-02-15,2025-02-15,
+D0086,C052,H. Musa,Subscription,115800.0,Won,Closed Won,2024-07-19,2024-11-03,2024-11-03,
+D0087,C044,H. Musa,Services,10900.0,Won,Closed Won,2024-09-15,2024-10-23,2024-10-23,
+D0088,C024,D. Mensah,Product,21600.0,Won,Closed Won,2025-03-18,2025-03-31,2025-03-31,
+D0089,C045,K. Adewale,Subscription,93500.0,Won,Closed Won,2025-02-14,2025-04-10,2025-04-10,
+D0090,C034,D. Mensah,Subscription,106900.0,Won,Closed Won,2024-12-08,2025-03-07,2025-03-07,
+D0091,C043,D. Mensah,Subscription,9600.0,Won,Closed Won,2025-06-07,2025-07-15,2025-07-15,
+D0092,C005,F. Okoro,Services,148600.0,Won,Closed Won,2025-06-08,2025-09-19,2025-09-19,
+D0093,C022,H. Musa,Subscription,12000.0,Won,Closed Won,2025-05-25,2025-06-13,2025-06-13,
+D0094,C006,D. Mensah,Services,41000.0,Won,Closed Won,2025-08-21,2025-09-20,2025-09-20,
+D0095,C056,C. Eze,Subscription,54000.0,Won,Closed Won,2025-03-24,2025-05-27,2025-05-27,
+D0096,C001,C. Eze,Services,12400.0,Won,Closed Won,2025-07-25,2025-08-26,2025-08-26,
+D0097,C032,D. Mensah,Subscription,16700.0,Won,Closed Won,2025-10-18,2025-11-29,2025-11-29,
+D0098,C021,C. Eze,Services,9200.0,Won,Closed Won,2025-06-03,2025-07-16,2025-07-16,
+D0099,C029,A. Bello,Product,84900.0,Won,Closed Won,2025-07-01,2025-08-24,2025-08-24,
+D0100,C035,A. Bello,Services,26000.0,Won,Closed Won,2025-08-27,2025-10-09,2025-10-09,
+D0101,C034,A. Bello,Product,79600.0,Won,Closed Won,2025-07-15,2025-08-31,2025-08-31,
+D0102,C003,C. Eze,Subscription,56400.0,Won,Closed Won,2024-10-06,2024-12-13,2024-12-13,
+D0103,C045,F. Okoro,Services,107500.0,Won,Closed Won,2024-07-30,2024-10-25,2024-10-25,
+D0104,C009,K. Adewale,Subscription,20100.0,Won,Closed Won,2025-07-12,2025-08-12,2025-08-12,
+D0105,C056,K. Adewale,Product,99100.0,Won,Closed Won,2025-03-16,2025-05-22,2025-05-22,
+D0106,C012,C. Eze,Subscription,13600.0,Won,Closed Won,2025-05-24,2025-06-07,2025-06-07,
+D0107,C012,K. Adewale,Subscription,19200.0,Won,Closed Won,2024-10-05,2024-10-31,2024-10-31,
+D0108,C002,K. Adewale,Product,19700.0,Won,Closed Won,2025-09-25,2025-10-24,2025-10-24,
+D0109,C040,K. Adewale,Subscription,10400.0,Won,Closed Won,2025-06-13,2025-07-24,2025-07-24,
+D0110,C051,C. Eze,Product,18500.0,Won,Closed Won,2025-03-04,2025-03-26,2025-03-26,
+D0111,C044,H. Musa,Subscription,37700.0,Won,Closed Won,2025-06-26,2025-07-16,2025-07-16,
+D0112,C037,D. Mensah,Subscription,8400.0,Won,Closed Won,2025-06-20,2025-07-24,2025-07-24,
+D0113,C024,D. Mensah,Services,8100.0,Won,Closed Won,2025-09-13,2025-09-24,2025-09-24,
+D0114,C008,K. Adewale,Subscription,40900.0,Won,Closed Won,2024-11-12,2025-01-13,2025-01-13,
+D0115,C059,D. Mensah,Services,78100.0,Won,Closed Won,2024-09-26,2024-11-14,2024-11-14,
+D0116,C027,D. Mensah,Product,15800.0,Won,Closed Won,2024-10-02,2024-10-26,2024-10-26,
+D0117,C037,H. Musa,Product,16100.0,Won,Closed Won,2025-08-30,2025-09-30,2025-09-30,
+D0118,C039,H. Musa,Subscription,246700.0,Won,Closed Won,2024-12-29,2025-05-27,2025-05-27,
+D0119,C010,H. Musa,Product,17000.0,Won,Closed Won,2025-02-15,2025-03-18,2025-03-18,
+D0120,C002,A. Bello,Product,12000.0,Won,Closed Won,2024-11-19,2024-12-20,2024-12-20,
+D0121,C016,D. Mensah,Services,59300.0,Won,Closed Won,2025-06-27,2025-07-28,2025-07-28,
+D0122,C014,D. Mensah,Product,89600.0,Won,Closed Won,2025-08-22,2025-10-26,2025-10-26,
+D0123,C036,F. Okoro,Product,151700.0,Won,Closed Won,2025-08-26,2025-10-19,2025-10-19,
+D0124,C053,C. Eze,Services,18700.0,Won,Closed Won,2025-04-24,2025-05-16,2025-05-16,
+D0125,C046,K. Adewale,Product,98200.0,Won,Closed Won,2024-10-18,2025-03-15,2025-03-15,
+D0126,C031,F. Okoro,Subscription,11400.0,Won,Closed Won,2025-09-13,2025-10-15,2025-10-15,
+D0127,C008,K. Adewale,Subscription,88800.0,Won,Closed Won,2025-07-04,2025-08-04,2025-08-04,
+D0128,C004,F. Okoro,Subscription,11900.0,Won,Closed Won,2025-10-09,2025-10-20,2025-10-20,
+D0129,C036,D. Mensah,Services,58700.0,Won,Closed Won,2024-08-09,2024-10-09,2024-10-09,
+D0130,C035,C. Eze,Product,7200.0,Won,Closed Won,2025-06-13,2025-06-23,2025-06-23,
+D0131,C056,K. Adewale,Subscription,109500.0,Won,Closed Won,2024-10-18,2024-11-27,2024-11-27,
+D0132,C027,D. Mensah,Services,13500.0,Won,Closed Won,2024-10-23,2024-11-15,2024-11-15,
+D0133,C001,C. Eze,Product,16100.0,Won,Closed Won,2024-12-08,2024-12-21,2024-12-21,
+D0134,C013,C. Eze,Subscription,15400.0,Won,Closed Won,2025-09-10,2025-10-21,2025-10-21,
+D0135,C012,C. Eze,Services,9300.0,Won,Closed Won,2025-06-30,2025-07-18,2025-07-18,
+D0136,C040,D. Mensah,Product,9300.0,Won,Closed Won,2025-01-12,2025-02-03,2025-02-03,
+D0137,C053,D. Mensah,Product,13600.0,Won,Closed Won,2025-03-28,2025-04-14,2025-04-14,
+D0138,C029,A. Bello,Subscription,62500.0,Won,Closed Won,2025-10-27,2025-11-26,2025-11-26,
+D0139,C042,D. Mensah,Product,27100.0,Won,Closed Won,2025-03-22,2025-06-03,2025-06-03,
+D0140,C048,C. Eze,Product,45900.0,Won,Closed Won,2025-09-22,2025-11-01,2025-11-01,
+D0141,C013,D. Mensah,Subscription,10800.0,Won,Closed Won,2024-09-07,2024-10-16,2024-10-16,
+D0142,C050,F. Okoro,Product,11100.0,Won,Closed Won,2024-11-09,2024-11-30,2024-11-30,
+D0143,C005,A. Bello,Services,123700.0,Won,Closed Won,2025-02-21,2025-05-06,2025-05-06,
+D0144,C005,C. Eze,Subscription,157800.0,Won,Closed Won,2025-03-07,2025-06-16,2025-06-16,
+D0145,C021,K. Adewale,Services,21100.0,Won,Closed Won,2024-09-21,2024-10-02,2024-10-02,
+D0146,C048,D. Mensah,Product,16300.0,Won,Closed Won,2024-09-24,2024-10-31,2024-10-31,
+D0147,C044,C. Eze,Subscription,13200.0,Won,Closed Won,2025-06-04,2025-07-03,2025-07-03,
+D0148,C010,H. Musa,Subscription,6900.0,Won,Closed Won,2025-01-23,2025-02-09,2025-02-09,
+D0149,C046,H. Musa,Services,354600.0,Won,Closed Won,2024-08-17,2025-01-14,2025-01-14,
+D0150,C025,D. Mensah,Subscription,18200.0,Won,Closed Won,2025-10-15,2025-11-08,2025-11-08,
+D0151,C012,F. Okoro,Product,30900.0,Won,Closed Won,2024-08-23,2024-10-03,2024-10-03,
+D0152,C035,K. Adewale,Services,21900.0,Won,Closed Won,2025-01-21,2025-02-02,2025-02-02,
+D0153,C027,H. Musa,Product,6000.0,Won,Closed Won,2024-09-09,2024-10-18,2024-10-18,
+D0154,C045,H. Musa,Product,42100.0,Won,Closed Won,2024-12-06,2025-02-07,2025-02-07,
+D0155,C029,F. Okoro,Subscription,94000.0,Won,Closed Won,2025-09-04,2025-11-04,2025-11-04,
+D0156,C014,D. Mensah,Services,79000.0,Won,Closed Won,2025-07-30,2025-10-24,2025-10-24,
+D0157,C055,D. Mensah,Subscription,16600.0,Won,Closed Won,2025-08-24,2025-09-09,2025-09-09,
+D0158,C045,A. Bello,Subscription,89000.0,Won,Closed Won,2024-11-16,2025-01-24,2025-01-24,
+D0159,C058,F. Okoro,Product,103500.0,Won,Closed Won,2025-07-09,2025-10-03,2025-10-03,
+D0160,C023,C. Eze,Subscription,189500.0,Won,Closed Won,2024-08-23,2025-01-19,2025-01-19,
+D0161,C021,D. Mensah,Services,14800.0,Won,Closed Won,2025-02-18,2025-03-28,2025-03-28,
+D0162,C060,K. Adewale,Services,32000.0,Won,Closed Won,2025-08-18,2025-09-11,2025-09-11,
+D0163,C041,C. Eze,Services,103300.0,Won,Closed Won,2025-05-02,2025-06-08,2025-06-08,
+D0164,C038,H. Musa,Services,42900.0,Won,Closed Won,2025-10-09,2025-11-24,2025-11-24,
+D0165,C060,C. Eze,Product,16300.0,Won,Closed Won,2025-02-13,2025-03-26,2025-03-26,
+D0166,C004,A. Bello,Product,19100.0,Won,Closed Won,2025-07-19,2025-08-11,2025-08-11,
+D0167,C003,D. Mensah,Product,64400.0,Won,Closed Won,2025-08-14,2025-10-21,2025-10-21,
+D0168,C025,K. Adewale,Product,16900.0,Won,Closed Won,2024-09-26,2024-10-25,2024-10-25,
+D0169,C029,C. Eze,Services,78300.0,Won,Closed Won,2024-08-14,2024-10-30,2024-10-30,
+D0170,C009,C. Eze,Subscription,9800.0,Won,Closed Won,2025-10-09,2025-11-18,2025-11-18,
+D0171,C060,C. Eze,Product,9500.0,Won,Closed Won,2025-02-13,2025-03-13,2025-03-13,
+D0172,C010,H. Musa,Subscription,12700.0,Won,Closed Won,2025-07-04,2025-08-06,2025-08-06,
+D0173,C051,C. Eze,Subscription,8200.0,Won,Closed Won,2025-09-02,2025-09-24,2025-09-24,
+D0174,C029,H. Musa,Product,61700.0,Won,Closed Won,2025-02-13,2025-05-01,2025-05-01,
+D0175,C042,F. Okoro,Subscription,71100.0,Won,Closed Won,2025-05-12,2025-07-25,2025-07-25,
+D0176,C002,D. Mensah,Product,12500.0,Won,Closed Won,2024-12-05,2024-12-22,2024-12-22,
+D0177,C032,D. Mensah,Subscription,12500.0,Won,Closed Won,2025-09-23,2025-10-16,2025-10-16,
+D0178,C050,D. Mensah,Services,13400.0,Won,Closed Won,2025-02-19,2025-03-08,2025-03-08,
+D0179,C020,D. Mensah,Services,246600.0,Won,Closed Won,2024-12-02,2025-03-11,2025-03-11,
+D0180,C046,C. Eze,Product,295000.0,Won,Closed Won,2025-07-03,2025-11-22,2025-11-22,
+D0181,C045,K. Adewale,Product,24400.0,Won,Closed Won,2025-05-13,2025-08-08,2025-08-08,
+D0182,C019,A. Bello,Product,27400.0,Won,Closed Won,2025-08-23,2025-11-15,2025-11-15,
+D0183,C013,F. Okoro,Subscription,2300.0,Won,Closed Won,2025-04-09,2025-05-09,2025-05-09,
+D0184,C041,C. Eze,Product,23600.0,Won,Closed Won,2024-10-15,2024-12-01,2024-12-01,
+D0185,C049,A. Bello,Subscription,40800.0,Won,Closed Won,2024-10-15,2024-12-28,2024-12-28,
+D0186,C023,A. Bello,Subscription,174300.0,Won,Closed Won,2025-02-19,2025-05-14,2025-05-14,
+D0187,C018,C. Eze,Product,253700.0,Won,Closed Won,2024-09-04,2025-01-10,2025-01-10,
+D0188,C016,A. Bello,Subscription,41000.0,Won,Closed Won,2025-08-16,2025-10-18,2025-10-18,
+D0189,C006,A. Bello,Subscription,90900.0,Won,Closed Won,2025-06-10,2025-07-25,2025-07-25,
+D0190,C020,A. Bello,Subscription,192200.0,Won,Closed Won,2024-08-29,2025-01-23,2025-01-23,
+D0191,C014,H. Musa,Product,93400.0,Won,Closed Won,2024-07-18,2024-11-01,2024-11-01,
+D0192,C048,D. Mensah,Subscription,12500.0,Won,Closed Won,2025-06-10,2025-07-23,2025-07-23,
+D0193,C005,K. Adewale,Product,211100.0,Won,Closed Won,2024-07-24,2024-10-29,2024-10-29,
+D0194,C003,H. Musa,Product,64800.0,Won,Closed Won,2024-12-15,2025-03-12,2025-03-12,
+D0195,C051,D. Mensah,Product,4100.0,Won,Closed Won,2025-03-31,2025-04-21,2025-04-21,
+D0196,C016,K. Adewale,Subscription,127000.0,Won,Closed Won,2024-08-30,2024-10-26,2024-10-26,
+D0197,C027,F. Okoro,Services,14300.0,Won,Closed Won,2025-02-17,2025-03-20,2025-03-20,
+D0198,C020,H. Musa,Services,318700.0,Won,Closed Won,2025-07-19,2025-11-28,2025-11-28,
+D0199,C050,D. Mensah,Subscription,12400.0,Won,Closed Won,2025-05-23,2025-06-16,2025-06-16,
+D0200,C055,C. Eze,Subscription,15100.0,Won,Closed Won,2024-10-26,2024-11-25,2024-11-25,
+D0201,C058,C. Eze,Product,161900.0,Won,Closed Won,2025-02-12,2025-05-11,2025-05-11,
+D0202,C046,F. Okoro,Product,283000.0,Won,Closed Won,2025-02-09,2025-05-26,2025-05-26,
+D0203,C038,C. Eze,Services,100700.0,Won,Closed Won,2025-01-28,2025-04-28,2025-04-28,
+D0204,C033,A. Bello,Services,24500.0,Won,Closed Won,2025-07-24,2025-08-15,2025-08-15,
+D0205,C035,A. Bello,Services,28600.0,Won,Closed Won,2024-09-20,2024-11-04,2024-11-04,
+D0206,C035,C. Eze,Services,9300.0,Won,Closed Won,2025-07-28,2025-09-11,2025-09-11,
+D0207,C004,A. Bello,Services,7800.0,Won,Closed Won,2025-01-21,2025-02-28,2025-02-28,
+D0208,C031,K. Adewale,Services,15400.0,Won,Closed Won,2025-05-15,2025-05-30,2025-05-30,
+D0209,C004,K. Adewale,Subscription,20500.0,Won,Closed Won,2024-10-28,2024-11-29,2024-11-29,
+D0210,C040,A. Bello,Subscription,9800.0,Won,Closed Won,2024-12-19,2025-01-09,2025-01-09,
+D0211,C010,A. Bello,Services,23700.0,Won,Closed Won,2025-07-04,2025-08-12,2025-08-12,
+D0212,C025,H. Musa,Subscription,11200.0,Won,Closed Won,2025-08-30,2025-09-13,2025-09-13,
+D0213,C010,F. Okoro,Services,19200.0,Won,Closed Won,2025-08-07,2025-08-20,2025-08-20,
+D0214,C037,A. Bello,Subscription,11000.0,Won,Closed Won,2025-01-10,2025-02-22,2025-02-22,
+D0215,C042,D. Mensah,Subscription,34600.0,Won,Closed Won,2025-04-16,2025-05-18,2025-05-18,
+D0216,C020,A. Bello,Product,125100.0,Won,Closed Won,2025-06-10,2025-09-02,2025-09-02,
+D0217,C001,D. Mensah,Services,21900.0,Won,Closed Won,2025-08-26,2025-10-10,2025-10-10,
+D0218,C015,A. Bello,Subscription,29600.0,Won,Closed Won,2025-03-05,2025-04-18,2025-04-18,
+D0219,C015,F. Okoro,Services,10700.0,Won,Closed Won,2025-02-24,2025-04-06,2025-04-06,
+D0220,C042,A. Bello,Services,27500.0,Won,Closed Won,2025-02-18,2025-04-27,2025-04-27,
+D0221,C023,A. Bello,Subscription,221200.0,Won,Closed Won,2025-06-05,2025-09-23,2025-09-23,
+D0222,C003,F. Okoro,Services,47800.0,Won,Closed Won,2025-08-30,2025-11-02,2025-11-02,
+D0223,C048,K. Adewale,Subscription,19300.0,Won,Closed Won,2025-03-11,2025-04-08,2025-04-08,
+D0224,C035,A. Bello,Services,16700.0,Won,Closed Won,2025-02-18,2025-03-09,2025-03-09,
+D0225,C053,F. Okoro,Product,19100.0,Won,Closed Won,2025-07-13,2025-08-15,2025-08-15,
+D0226,C057,H. Musa,Services,190700.0,Won,Closed Won,2024-10-27,2025-03-17,2025-03-17,
+D0227,C007,K. Adewale,Subscription,27100.0,Won,Closed Won,2024-10-20,2024-11-30,2024-11-30,
+D0228,C037,K. Adewale,Subscription,25400.0,Won,Closed Won,2024-12-09,2025-01-07,2025-01-07,
+D0229,C035,K. Adewale,Subscription,12500.0,Won,Closed Won,2025-01-13,2025-02-27,2025-02-27,
+D0230,C030,H. Musa,Subscription,141400.0,Won,Closed Won,2025-02-21,2025-06-24,2025-06-24,
+D0231,C037,H. Musa,Subscription,11900.0,Lost,Closed Lost,2025-09-23,2025-11-07,2025-11-07,Budget freeze
+D0232,C018,A. Bello,Services,157000.0,Lost,Closed Lost,2025-05-07,2025-08-23,2025-08-23,Competitor
+D0233,C012,K. Adewale,Product,11500.0,Lost,Closed Lost,2025-10-02,2025-11-09,2025-11-09,Budget freeze
+D0234,C012,K. Adewale,Subscription,18400.0,Lost,Closed Lost,2025-01-14,2025-02-11,2025-02-11,Budget freeze
+D0235,C015,F. Okoro,Product,19000.0,Lost,Closed Lost,2025-05-07,2025-05-19,2025-05-19,Budget freeze
+D0236,C057,D. Mensah,Services,297800.0,Lost,Closed Lost,2024-12-26,2025-03-06,2025-03-06,No decision
+D0237,C034,F. Okoro,Subscription,43600.0,Lost,Closed Lost,2025-03-26,2025-05-14,2025-05-14,Budget freeze
+D0238,C016,D. Mensah,Services,31700.0,Lost,Closed Lost,2025-04-20,2025-06-07,2025-06-07,No decision
+D0239,C048,K. Adewale,Services,12700.0,Lost,Closed Lost,2025-10-05,2025-10-16,2025-10-16,No decision
+D0240,C018,C. Eze,Product,171700.0,Lost,Closed Lost,2025-06-15,2025-09-13,2025-09-13,No decision
+D0241,C046,C. Eze,Services,382000.0,Lost,Closed Lost,2025-05-21,2025-08-22,2025-08-22,Competitor
+D0242,C009,F. Okoro,Subscription,11200.0,Lost,Closed Lost,2025-04-01,2025-05-04,2025-05-04,Price
+D0243,C055,F. Okoro,Services,13300.0,Lost,Closed Lost,2025-09-05,2025-09-18,2025-09-18,Price
+D0244,C010,F. Okoro,Services,14200.0,Lost,Closed Lost,2025-08-01,2025-08-25,2025-08-25,No decision
+D0245,C026,C. Eze,Services,43300.0,Lost,Closed Lost,2025-05-16,2025-08-09,2025-08-09,Price
+D0246,C013,C. Eze,Subscription,10200.0,Lost,Closed Lost,2025-09-06,2025-09-24,2025-09-24,Budget freeze
+D0247,C012,H. Musa,Subscription,23600.0,Lost,Closed Lost,2025-02-25,2025-04-03,2025-04-03,Competitor
+D0248,C028,K. Adewale,Services,27700.0,Lost,Closed Lost,2025-09-30,2025-10-12,2025-10-12,Competitor
+D0249,C058,F. Okoro,Subscription,54400.0,Lost,Closed Lost,2025-07-20,2025-11-29,2025-11-29,Competitor
+D0250,C001,A. Bello,Subscription,9000.0,Lost,Closed Lost,2025-09-21,2025-10-03,2025-10-03,Competitor
+D0251,C025,D. Mensah,Subscription,13600.0,Lost,Closed Lost,2025-08-14,2025-09-28,2025-09-28,Budget freeze
+D0252,C030,F. Okoro,Subscription,339800.0,Lost,Closed Lost,2025-06-10,2025-10-05,2025-10-05,Budget freeze
+D0253,C045,D. Mensah,Product,41400.0,Lost,Closed Lost,2025-03-11,2025-05-29,2025-05-29,No decision
+D0254,C003,K. Adewale,Product,75600.0,Lost,Closed Lost,2024-12-24,2025-03-10,2025-03-10,No decision
+D0255,C050,A. Bello,Subscription,11800.0,Lost,Closed Lost,2025-02-02,2025-02-25,2025-02-25,No decision
+D0256,C038,K. Adewale,Product,71000.0,Lost,Closed Lost,2025-09-18,2025-10-20,2025-10-20,Competitor
+D0257,C021,A. Bello,Services,13200.0,Lost,Closed Lost,2025-10-24,2025-11-20,2025-11-20,Price
+D0258,C051,H. Musa,Subscription,14700.0,Lost,Closed Lost,2025-05-17,2025-06-14,2025-06-14,Competitor
+D0259,C027,D. Mensah,Subscription,15400.0,Lost,Closed Lost,2025-05-28,2025-06-11,2025-06-11,Budget freeze
+D0260,C034,K. Adewale,Services,146600.0,Lost,Closed Lost,2025-01-16,2025-04-10,2025-04-10,Price
+D0261,C026,H. Musa,Services,37800.0,Lost,Closed Lost,2025-05-24,2025-08-08,2025-08-08,No decision
+D0262,C009,F. Okoro,Product,39900.0,Lost,Closed Lost,2025-01-29,2025-03-06,2025-03-06,No decision
+D0263,C051,D. Mensah,Services,10900.0,Lost,Closed Lost,2025-05-10,2025-06-08,2025-06-08,Budget freeze
+D0264,C046,D. Mensah,Subscription,199200.0,Lost,Closed Lost,2024-11-26,2025-04-15,2025-04-15,No decision
+D0265,C001,K. Adewale,Product,31200.0,Lost,Closed Lost,2025-06-01,2025-06-24,2025-06-24,Budget freeze
+D0266,C014,D. Mensah,Services,193500.0,Lost,Closed Lost,2025-03-30,2025-07-29,2025-07-29,Competitor
+D0267,C001,C. Eze,Subscription,17500.0,Lost,Closed Lost,2025-01-13,2025-02-24,2025-02-24,Competitor
+D0268,C026,H. Musa,Subscription,30400.0,Lost,Closed Lost,2025-09-04,2025-11-23,2025-11-23,Budget freeze
+D0269,C057,K. Adewale,Services,406400.0,Lost,Closed Lost,2024-12-28,2025-03-28,2025-03-28,Price
+D0270,C046,H. Musa,Subscription,200900.0,Lost,Closed Lost,2024-11-10,2025-03-31,2025-03-31,No decision
+D0271,C005,D. Mensah,Subscription,388700.0,Lost,Closed Lost,2025-10-18,2025-12-19,2025-12-19,Price
+D0272,C037,A. Bello,Subscription,9400.0,Lost,Closed Lost,2025-08-24,2025-09-13,2025-09-13,Competitor
+D0273,C056,H. Musa,Services,47000.0,Lost,Closed Lost,2025-02-27,2025-04-08,2025-04-08,Price
+D0274,C036,A. Bello,Services,70400.0,Lost,Closed Lost,2025-08-21,2025-10-08,2025-10-08,Price
+D0275,C017,D. Mensah,Services,87500.0,Lost,Closed Lost,2025-08-14,2025-12-01,2025-12-01,Price
+D0276,C053,D. Mensah,Product,20900.0,Lost,Closed Lost,2025-09-04,2025-10-06,2025-10-06,Budget freeze
+D0277,C054,K. Adewale,Subscription,21300.0,Lost,Closed Lost,2025-05-16,2025-06-08,2025-06-08,Competitor
+D0278,C023,D. Mensah,Services,338800.0,Lost,Closed Lost,2025-08-05,2025-10-12,2025-10-12,Competitor
+D0279,C031,A. Bello,Product,14100.0,Lost,Closed Lost,2025-04-16,2025-04-27,2025-04-27,Budget freeze
+D0280,C024,A. Bello,Product,10700.0,Lost,Closed Lost,2025-02-11,2025-03-07,2025-03-07,Price
+D0281,C001,F. Okoro,Product,7800.0,Lost,Closed Lost,2025-04-23,2025-05-29,2025-05-29,Competitor
+D0282,C041,A. Bello,Product,66400.0,Lost,Closed Lost,2025-04-11,2025-06-03,2025-06-03,Budget freeze
+D0283,C055,C. Eze,Services,13300.0,Lost,Closed Lost,2025-09-03,2025-09-17,2025-09-17,No decision
+D0284,C053,D. Mensah,Subscription,15500.0,Lost,Closed Lost,2025-07-21,2025-08-05,2025-08-05,No decision
+D0285,C055,K. Adewale,Product,34900.0,Lost,Closed Lost,2025-02-18,2025-03-04,2025-03-04,Budget freeze
+D0286,C036,F. Okoro,Subscription,123200.0,Lost,Closed Lost,2025-07-12,2025-09-09,2025-09-09,Price
+D0287,C026,K. Adewale,Subscription,59600.0,Lost,Closed Lost,2025-05-19,2025-07-14,2025-07-14,Competitor
+D0288,C026,D. Mensah,Subscription,22000.0,Lost,Closed Lost,2025-07-04,2025-08-26,2025-08-26,Budget freeze
+D0289,C022,A. Bello,Subscription,15200.0,Lost,Closed Lost,2025-08-06,2025-08-23,2025-08-23,Competitor
+D0290,C051,H. Musa,Services,15900.0,Lost,Closed Lost,2025-10-28,2025-11-16,2025-11-16,Competitor
+D0291,C012,K. Adewale,Services,11100.0,Lost,Closed Lost,2025-08-08,2025-09-09,2025-09-09,Budget freeze
+D0292,C043,C. Eze,Services,21400.0,Lost,Closed Lost,2025-05-10,2025-06-17,2025-06-17,Competitor
+D0293,C048,K. Adewale,Product,20800.0,Lost,Closed Lost,2025-10-11,2025-11-16,2025-11-16,Budget freeze
+D0294,C009,K. Adewale,Product,19800.0,Lost,Closed Lost,2025-05-12,2025-06-02,2025-06-02,Competitor
+D0295,C031,D. Mensah,Services,10800.0,Lost,Closed Lost,2025-09-15,2025-10-22,2025-10-22,Competitor
+D0296,C020,F. Okoro,Services,114800.0,Lost,Closed Lost,2025-07-12,2025-10-20,2025-10-20,Competitor
+D0297,C016,F. Okoro,Product,20900.0,Lost,Closed Lost,2025-02-13,2025-05-09,2025-05-09,Price
+D0298,C040,D. Mensah,Services,44900.0,Lost,Closed Lost,2025-09-04,2025-10-02,2025-10-02,Price
+D0299,C012,A. Bello,Services,33800.0,Lost,Closed Lost,2025-07-20,2025-08-12,2025-08-12,Budget freeze
+D0300,C024,C. Eze,Product,15500.0,Lost,Closed Lost,2025-09-20,2025-10-28,2025-10-28,Budget freeze
+D0301,C016,K. Adewale,Subscription,70900.0,Lost,Closed Lost,2025-07-13,2025-08-16,2025-08-16,No decision
+D0302,C002,F. Okoro,Product,10600.0,Lost,Closed Lost,2025-10-28,2025-11-21,2025-11-21,Competitor
+D0303,C050,H. Musa,Subscription,16700.0,Lost,Closed Lost,2025-01-15,2025-02-12,2025-02-12,No decision
+D0304,C039,F. Okoro,Subscription,81500.0,Lost,Closed Lost,2025-02-05,2025-05-02,2025-05-02,Budget freeze
+D0305,C010,F. Okoro,Services,12100.0,Lost,Closed Lost,2025-03-26,2025-04-21,2025-04-21,Competitor
+D0306,C052,H. Musa,Services,432500.0,Lost,Closed Lost,2025-05-20,2025-09-08,2025-09-08,Price
+D0307,C050,A. Bello,Services,6000.0,Lost,Closed Lost,2025-02-17,2025-03-11,2025-03-11,Competitor
+D0308,C013,D. Mensah,Services,12600.0,Lost,Closed Lost,2025-02-06,2025-03-18,2025-03-18,Budget freeze
+D0309,C059,C. Eze,Subscription,42000.0,Lost,Closed Lost,2025-01-22,2025-03-20,2025-03-20,No decision
+D0310,C005,F. Okoro,Subscription,364300.0,Lost,Closed Lost,2025-09-09,2025-12-13,2025-12-13,Competitor
+D0311,C014,A. Bello,Subscription,449500.0,Lost,Closed Lost,2025-05-18,2025-08-28,2025-08-28,Competitor
+D0312,C014,F. Okoro,Product,150300.0,Lost,Closed Lost,2024-11-19,2025-03-08,2025-03-08,Price
+D0313,C057,K. Adewale,Services,264600.0,Lost,Closed Lost,2025-07-12,2025-11-17,2025-11-17,Budget freeze
+D0314,C005,C. Eze,Subscription,151700.0,Lost,Closed Lost,2025-06-17,2025-10-17,2025-10-17,Price
+D0315,C034,H. Musa,Subscription,92500.0,Lost,Closed Lost,2025-03-12,2025-05-07,2025-05-07,Competitor
+D0316,C010,K. Adewale,Product,10500.0,Lost,Closed Lost,2025-01-05,2025-02-09,2025-02-09,Price
+D0317,C011,A. Bello,Product,67800.0,Lost,Closed Lost,2024-11-19,2025-03-15,2025-03-15,Budget freeze
+D0318,C004,H. Musa,Subscription,29800.0,Lost,Closed Lost,2025-10-04,2025-11-18,2025-11-18,Competitor
+D0319,C024,H. Musa,Subscription,12400.0,Lost,Closed Lost,2025-11-08,2025-12-02,2025-12-02,Competitor
+D0320,C031,K. Adewale,Subscription,34600.0,Lost,Closed Lost,2025-05-04,2025-05-27,2025-05-27,Price
+D0321,C020,F. Okoro,Subscription,446500.0,Lost,Closed Lost,2025-02-24,2025-04-26,2025-04-26,No decision
+D0322,C041,K. Adewale,Subscription,50600.0,Lost,Closed Lost,2025-06-26,2025-08-05,2025-08-05,Competitor
+D0323,C026,H. Musa,Product,86700.0,Lost,Closed Lost,2024-11-21,2025-01-24,2025-01-24,Budget freeze
+D0324,C057,C. Eze,Subscription,129600.0,Lost,Closed Lost,2024-11-12,2025-03-31,2025-03-31,Price
+D0325,C017,D. Mensah,Subscription,141300.0,Lost,Closed Lost,2024-10-06,2025-02-05,2025-02-05,Competitor
+D0326,C031,D. Mensah,Subscription,5100.0,Lost,Closed Lost,2025-08-19,2025-09-18,2025-09-18,Competitor
+D0327,C033,F. Okoro,Subscription,8200.0,Lost,Closed Lost,2025-01-28,2025-03-05,2025-03-05,No decision
+D0328,C054,C. Eze,Services,23300.0,Lost,Closed Lost,2025-03-10,2025-04-06,2025-04-06,No decision
+D0329,C060,C. Eze,Services,10600.0,Lost,Closed Lost,2025-12-02,2025-12-18,2025-12-18,Price
+D0330,C016,A. Bello,Subscription,48600.0,Lost,Closed Lost,2025-09-08,2025-12-06,2025-12-06,Price
+D0331,C045,C. Eze,Product,64200.0,Lost,Closed Lost,2025-09-12,2025-11-03,2025-11-03,Competitor
+D0332,C057,D. Mensah,Subscription,315100.0,Lost,Closed Lost,2025-05-18,2025-09-20,2025-09-20,Competitor
+D0333,C022,K. Adewale,Services,29600.0,Lost,Closed Lost,2025-06-13,2025-07-18,2025-07-18,Budget freeze
+D0334,C007,C. Eze,Product,99300.0,Lost,Closed Lost,2025-07-05,2025-09-07,2025-09-07,Competitor
+D0335,C007,C. Eze,Subscription,48200.0,Lost,Closed Lost,2025-05-01,2025-07-20,2025-07-20,Competitor
+D0336,C014,H. Musa,Subscription,89100.0,Lost,Closed Lost,2025-09-10,2025-11-10,2025-11-10,Competitor
+D0337,C043,D. Mensah,Product,20700.0,Lost,Closed Lost,2025-08-18,2025-09-12,2025-09-12,No decision
+D0338,C042,H. Musa,Subscription,127800.0,Lost,Closed Lost,2025-01-21,2025-03-31,2025-03-31,Budget freeze
+D0339,C018,D. Mensah,Subscription,181100.0,Lost,Closed Lost,2025-01-10,2025-03-11,2025-03-11,No decision
+D0340,C034,D. Mensah,Product,94900.0,Lost,Closed Lost,2025-08-08,2025-10-21,2025-10-21,Competitor
+D0341,C059,D. Mensah,Services,47000.0,Open,Negotiation,2025-09-10,,2026-05-05,
+D0342,C049,D. Mensah,Product,54000.0,Open,Qualified,2025-07-17,,2026-04-30,
+D0343,C022,D. Mensah,Services,12100.0,Open,Negotiation,2025-11-17,,2026-01-19,
+D0344,C057,F. Okoro,Subscription,75000.0,Open,Prospect,2025-07-17,,2026-06-01,
+D0345,C038,C. Eze,Subscription,43300.0,Open,Prospect,2025-08-05,,2026-05-01,
+D0346,C052,A. Bello,Services,77500.0,Open,Prospect,2025-06-05,,2026-01-20,
+D0347,C050,C. Eze,Subscription,15000.0,Open,Proposal,2025-07-24,,2026-06-19,
+D0348,C021,F. Okoro,Services,9400.0,Open,Negotiation,2025-11-01,,2026-06-05,
+D0349,C047,H. Musa,Subscription,60300.0,Open,Proposal,2025-08-03,,2026-02-18,
+D0350,C007,F. Okoro,Subscription,43800.0,Open,Prospect,2025-08-28,,2026-02-26,
+D0351,C057,D. Mensah,Subscription,212200.0,Open,Negotiation,2025-10-20,,2026-05-22,
+D0352,C060,K. Adewale,Subscription,11700.0,Open,Proposal,2025-06-01,,2026-02-25,
+D0353,C045,F. Okoro,Subscription,55300.0,Open,Prospect,2025-07-13,,2026-03-07,
+D0354,C012,F. Okoro,Services,13800.0,Open,Qualified,2025-09-11,,2026-05-30,
+D0355,C002,H. Musa,Services,27900.0,Open,Proposal,2025-07-26,,2026-05-25,
+D0356,C026,F. Okoro,Product,69100.0,Open,Prospect,2025-07-03,,2026-02-03,
+D0357,C024,C. Eze,Product,10500.0,Open,Prospect,2025-08-15,,2026-05-26,
+D0358,C024,H. Musa,Subscription,7800.0,Open,Qualified,2025-09-30,,2026-03-20,
+D0359,C023,H. Musa,Services,174600.0,Open,Negotiation,2025-11-03,,2026-05-14,
+D0360,C018,H. Musa,Subscription,188700.0,Open,Negotiation,2025-10-26,,2026-05-27,
+D0361,C049,K. Adewale,Subscription,111100.0,Open,Prospect,2025-10-08,,2026-06-23,
+D0362,C032,F. Okoro,Services,18400.0,Open,Negotiation,2025-08-25,,2026-04-20,
+D0363,C028,F. Okoro,Services,35700.0,Open,Prospect,2025-06-21,,2026-02-25,
+D0364,C026,K. Adewale,Services,52000.0,Open,Negotiation,2025-07-15,,2026-04-09,
+D0365,C006,F. Okoro,Services,99700.0,Open,Qualified,2025-12-03,,2026-04-14,
+D0366,C015,D. Mensah,Subscription,10600.0,Open,Prospect,2025-07-21,,2026-02-22,
+D0367,C026,D. Mensah,Services,104300.0,Open,Qualified,2025-08-16,,2026-02-21,
+D0368,C042,A. Bello,Subscription,72800.0,Open,Proposal,2025-07-16,,2026-03-02,
+D0369,C016,K. Adewale,Services,79900.0,Open,Negotiation,2025-09-05,,2026-04-01,
+D0370,C036,K. Adewale,Subscription,55100.0,Open,Proposal,2025-11-12,,2026-06-02,
+D0371,C037,H. Musa,Product,28500.0,Open,Proposal,2025-10-22,,2026-01-28,
+D0372,C017,K. Adewale,Product,201000.0,Open,Prospect,2025-09-19,,2026-06-09,
+D0373,C044,H. Musa,Services,3300.0,Open,Negotiation,2025-09-29,,2026-03-18,
+D0374,C021,D. Mensah,Subscription,25700.0,Open,Proposal,2025-08-22,,2026-02-13,
+D0375,C024,C. Eze,Subscription,12800.0,Open,Qualified,2025-11-27,,2026-02-05,
+D0376,C028,A. Bello,Services,7100.0,Open,Prospect,2025-07-01,,2026-02-08,
+D0377,C016,H. Musa,Subscription,67300.0,Open,Proposal,2025-07-30,,2026-03-29,
+D0378,C044,F. Okoro,Services,20700.0,Open,Negotiation,2025-07-31,,2026-01-22,
+D0379,C006,C. Eze,Services,113400.0,Open,Negotiation,2025-06-05,,2026-06-19,
+D0380,C004,C. Eze,Services,29700.0,Open,Qualified,2025-10-24,,2026-05-09,
+D0381,C034,A. Bello,Product,38500.0,Open,Prospect,2025-09-09,,2026-03-04,
+D0382,C058,D. Mensah,Services,359400.0,Open,Qualified,2025-11-04,,2026-03-30,
+D0383,C019,A. Bello,Subscription,111500.0,Open,Proposal,2025-12-13,,2026-01-16,
+D0384,C005,K. Adewale,Subscription,187200.0,Open,Prospect,2025-06-25,,2026-06-01,
+D0385,C019,C. Eze,Product,50800.0,Open,Proposal,2025-10-17,,2026-02-07,
+D0386,C002,K. Adewale,Subscription,8500.0,Open,Proposal,2025-07-19,,2026-02-28,
+D0387,C056,F. Okoro,Services,56500.0,Open,Prospect,2025-12-13,,2026-02-06,
+D0388,C040,D. Mensah,Product,14000.0,Open,Proposal,2025-06-03,,2026-06-24,
+D0389,C031,A. Bello,Services,7300.0,Open,Negotiation,2025-09-13,,2026-03-05,
+D0390,C036,F. Okoro,Subscription,101400.0,Open,Prospect,2025-06-26,,2026-04-29,
+D0391,C043,H. Musa,Product,7300.0,Open,Prospect,2025-06-17,,2026-04-17,
+D0392,C007,K. Adewale,Product,97600.0,Open,Proposal,2025-08-04,,2026-01-21,
+D0393,C043,A. Bello,Product,9200.0,Open,Qualified,2025-07-06,,2026-04-15,
+D0394,C042,D. Mensah,Services,54200.0,Open,Negotiation,2025-06-19,,2026-05-08,
+D0395,C004,K. Adewale,Product,18800.0,Open,Proposal,2025-11-12,,2026-06-08,

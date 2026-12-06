@@ -1,0 +1,61 @@
+customer_id,customer_name,segment,country,billing_currency,payment_terms_days
+C001,Nimbus Energy Ltd,SMB,Germany,EUR,30
+C002,Harbor Energy Ltd,SMB,United States,USD,30
+C003,Cedar Retail Ltd,Mid-Market,United Kingdom,GBP,45
+C004,Lagoon Capital Ltd,SMB,Nigeria,NGN,30
+C005,Monarch Media Ltd,Enterprise,United Kingdom,GBP,60
+C006,Pinnacle Industries Ltd,Mid-Market,United States,USD,45
+C007,Bluewave Industries Ltd,Mid-Market,Nigeria,NGN,45
+C008,Lagoon Energy Ltd,Mid-Market,France,EUR,45
+C009,Zenith Retail Ltd,SMB,United States,USD,30
+C010,Monarch Energy Ltd,SMB,United States,USD,30
+C011,Cedar Foods Ltd,Enterprise,United States,USD,60
+C012,Pinnacle Capital Ltd,SMB,United States,USD,30
+C013,Tidewater Telecom Ltd,SMB,United States,USD,30
+C014,Kestrel Foods Ltd,Enterprise,United Kingdom,GBP,60
+C015,Zenith Logistics Ltd,SMB,Nigeria,NGN,30
+C016,Nimbus Capital Ltd,Mid-Market,Germany,EUR,45
+C017,Cedar Industries Ltd,Enterprise,Kenya,USD,60
+C018,Falcon Media Ltd,Enterprise,Nigeria,NGN,60
+C019,Summit Agro Ltd,Mid-Market,France,EUR,45
+C020,Orchid Industries Ltd,Enterprise,United States,USD,60
+C021,Granite Media Ltd,SMB,Kenya,USD,30
+C022,Nimbus Media Ltd,SMB,United States,USD,30
+C023,Pinnacle Health Ltd,Enterprise,Ghana,USD,60
+C024,Kestrel Retail Ltd,SMB,United States,USD,30
+C025,Vertex Telecom Ltd,SMB,Nigeria,NGN,30
+C026,Kestrel Capital Ltd,Mid-Market,Germany,EUR,45
+C027,Orchid Agro Ltd,SMB,Nigeria,NGN,30
+C028,Vertex Foods Ltd,SMB,Kenya,USD,30
+C029,Pinnacle Media Ltd,Mid-Market,United States,USD,45
+C030,Harbor Media Ltd,Enterprise,Netherlands,EUR,60
+C031,Juniper Foods Ltd,SMB,Nigeria,NGN,30
+C032,Vertex Media Ltd,SMB,Netherlands,EUR,30
+C033,Riverstone Capital Ltd,SMB,Nigeria,NGN,30
+C034,Kestrel Telecom Ltd,Mid-Market,United States,USD,45
+C035,Evergreen Health Ltd,SMB,France,EUR,30
+C036,Zenith Media Ltd,Mid-Market,Nigeria,NGN,45
+C037,Delta Energy Ltd,SMB,United States,USD,30
+C038,Delta Foods Ltd,Mid-Market,United States,USD,45
+C039,Juniper Capital Ltd,Enterprise,Nigeria,NGN,60
+C040,Riverstone Agro Ltd,SMB,Nigeria,NGN,30
+C041,Monarch Agro Ltd,Mid-Market,Nigeria,NGN,45
+C042,Juniper Retail Ltd,Mid-Market,Germany,EUR,45
+C043,Juniper Health Ltd,SMB,Nigeria,NGN,30
+C044,Evergreen Foods Ltd,SMB,Netherlands,EUR,30
+C045,Bluewave Media Ltd,Mid-Market,Netherlands,EUR,45
+C046,Nimbus Foods Ltd,Enterprise,United States,USD,60
+C047,Unity Logistics Ltd,Mid-Market,United States,USD,45
+C048,Bluewave Health Ltd,SMB,Nigeria,NGN,30
+C049,Harbor Industries Ltd,Mid-Market,Netherlands,EUR,45
+C050,Zenith Foods Ltd,SMB,Ghana,USD,30
+C051,Unity Energy Ltd,SMB,United States,USD,30
+C052,Ivory Telecom Ltd,Enterprise,United States,USD,60
+C053,Juniper Agro Ltd,SMB,United States,USD,30
+C054,Tidewater Industries Ltd,SMB,United States,USD,30
+C055,Evergreen Media Ltd,SMB,Netherlands,EUR,30
+C056,Apex Logistics Ltd,Mid-Market,Ghana,USD,45
+C057,Lagoon Media Ltd,Enterprise,United States,USD,60
+C058,Kestrel Media Ltd,Enterprise,United States,USD,60
+C059,Delta Health Ltd,Mid-Market,Nigeria,NGN,45
+C060,Bluewave Telecom Ltd,SMB,Netherlands,EUR,30

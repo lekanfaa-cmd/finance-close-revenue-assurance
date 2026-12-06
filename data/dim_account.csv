@@ -1,0 +1,6 @@
+account_code,account_name,account_class,is_active
+4000,Product Revenue,Revenue,True
+4100,Services Revenue,Revenue,True
+4200,Subscription Revenue,Revenue,True
+4900,Sales Returns & Allowances,Contra-Revenue,True
+1100,Accounts Receivable,Asset,True

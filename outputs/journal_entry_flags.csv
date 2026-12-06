@@ -1,0 +1,7 @@
+entry_id,doc_no,posting_date,created_date,posted_by,account_code,amount_usd,memo,weekend_posting,round_amount,created_after_period_end,missing_description,no_source_document
+JE0000213,JE-MAN-0001,2025-03-31,2025-04-04,mgr.adeyemi,4200,25000.0,Top-side adjustment,0,1,1,0,1
+JE0000486,JE-MAN-0002,2025-06-30,2025-07-06,mgr.adeyemi,4000,40000.0,,0,1,1,1,1
+JE0000681,JE-MAN-0003,2025-08-31,2025-09-05,fin.temp01,4100,18500.0,Manual accrual,1,0,1,0,1
+JE0000789,JE-MAN-0004,2025-09-30,2025-10-08,mgr.adeyemi,4200,30000.0,Top-side adjustment,0,1,1,0,1
+JE0000986,JE-MAN-0005,2025-11-30,2025-12-03,fin.temp01,4000,-12000.0,,1,1,1,1,1
+JE0001081,JE-MAN-0006,2025-12-31,2026-01-09,mgr.adeyemi,4200,50000.0,Year-end true-up,0,1,1,0,1

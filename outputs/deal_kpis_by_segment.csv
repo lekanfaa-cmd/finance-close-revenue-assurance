@@ -1,0 +1,4 @@
+segment,won,lost,win_rate_pct,avg_cycle_days,won_value_usd,avg_won_deal_usd
+Enterprise,44,28,61.1,105.0,7965300.0,181030.0
+Mid-Market,63,27,70.0,60.0,4248600.0,67438.0
+SMB,123,55,69.1,27.0,1957700.0,15916.0

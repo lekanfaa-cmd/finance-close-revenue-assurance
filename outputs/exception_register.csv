@@ -1,0 +1,83 @@
+exception_id,entry_id,doc_no,exception_type,period,effect_usd,detail,in_fy2025_scope,recommended_action
+EX-0001,JE0000004,INV-2024-000038,CUTOFF_OUT,2024-12,-3633.34,,False,Reclassify into this period (post here)
+EX-0002,JE0000003,INV-2024-000042,CUTOFF_OUT,2024-12,-3460.0,,False,Reclassify into this period (post here)
+EX-0003,JE0000004,INV-2024-000038,CUTOFF_IN,2025-01,3633.34,,True,Reclassify to the period the invoice belongs to (reverse here)
+EX-0004,JE0000003,INV-2024-000042,CUTOFF_IN,2025-01,3460.0,,True,Reclassify to the period the invoice belongs to (reverse here)
+EX-0005,JE0000010,INV-2025-000058,DUPLICATE,2025-01,12000.0,,True,Reverse the second posting; fix interface retry logic / add unique-document constraint
+EX-0006,JE0000220,INV-2025-000248,CUTOFF_OUT,2025-03,-4575.0,,True,Reclassify into this period (post here)
+EX-0007,JE0000217,INV-2025-000253,CUTOFF_OUT,2025-03,-2550.0,,True,Reclassify into this period (post here)
+EX-0008,JE0000214,INV-2025-000256,CUTOFF_OUT,2025-03,-13683.33,,True,Reclassify into this period (post here)
+EX-0009,JE0000145,INV-2025-000190,DUPLICATE,2025-03,8525.0,,True,Reverse the second posting; fix interface retry logic / add unique-document constraint
+EX-0010,JE0000139,INV-2025-000184,FX_ERROR,2025-03,78.71,,True,Re-translate at the invoice-month rate; lock FX table to period
+EX-0011,JE0000156,INV-2025-000199,FX_ERROR,2025-03,-64.21,,True,Re-translate at the invoice-month rate; lock FX table to period
+EX-0012,,INV-2025-000185,MISSING_POSTING,2025-03,-3416.67,,True,Post the missing billing document; investigate interface failure
+EX-0013,,INV-2025-000244,MISSING_POSTING,2025-03,-4140.0,,True,Post the missing billing document; investigate interface failure
+EX-0014,JE0000213,JE-MAN-0001,UNSUPPORTED_JE,2025-03,25000.0,,True,Reverse pending support; require documented approval for top-side journals
+EX-0015,JE0000220,INV-2025-000248,CUTOFF_IN,2025-04,4575.0,,True,Reclassify to the period the invoice belongs to (reverse here)
+EX-0016,JE0000217,INV-2025-000253,CUTOFF_IN,2025-04,2550.0,,True,Reclassify to the period the invoice belongs to (reverse here)
+EX-0017,JE0000214,INV-2025-000256,CUTOFF_IN,2025-04,13683.33,,True,Reclassify to the period the invoice belongs to (reverse here)
+EX-0018,JE0000304,INV-2025-000330,CUTOFF_OUT,2025-04,-82200.0,,True,Reclassify into this period (post here)
+EX-0019,JE0000305,INV-2025-000336,CUTOFF_OUT,2025-04,-95350.0,,True,Reclassify into this period (post here)
+EX-0020,JE0000307,INV-2025-000338,CUTOFF_OUT,2025-04,-2450.0,,True,Reclassify into this period (post here)
+EX-0021,JE0000286,INV-2025-000323,DUPLICATE,2025-04,8908.33,,True,Reverse the second posting; fix interface retry logic / add unique-document constraint
+EX-0022,JE0000290,CN-2025-00014,SIGN_ERROR,2025-04,903.34,,True,Correct sign of credit note; add interface validation (CN must be negative)
+EX-0023,JE0000304,INV-2025-000330,CUTOFF_IN,2025-05,82200.0,,True,Reclassify to the period the invoice belongs to (reverse here)
+EX-0024,JE0000305,INV-2025-000336,CUTOFF_IN,2025-05,95350.0,,True,Reclassify to the period the invoice belongs to (reverse here)
+EX-0025,JE0000307,INV-2025-000338,CUTOFF_IN,2025-05,2450.0,,True,Reclassify to the period the invoice belongs to (reverse here)
+EX-0026,JE0000398,INV-2025-000424,CUTOFF_OUT,2025-05,-2550.0,,True,Reclassify into this period (post here)
+EX-0027,JE0000323,INV-2025-000356,DUPLICATE,2025-05,15791.67,,True,Reverse the second posting; fix interface retry logic / add unique-document constraint
+EX-0028,,INV-2025-000361,MISSING_POSTING,2025-05,-61700.0,,True,Post the missing billing document; investigate interface failure
+EX-0029,JE0000398,INV-2025-000424,CUTOFF_IN,2025-06,2550.0,,True,Reclassify to the period the invoice belongs to (reverse here)
+EX-0030,JE0000487,INV-2025-000502,CUTOFF_OUT,2025-06,-3408.34,,True,Reclassify into this period (post here)
+EX-0031,JE0000466,INV-2025-000492,DUPLICATE,2025-06,8566.67,,True,Reverse the second posting; fix interface retry logic / add unique-document constraint
+EX-0032,JE0000392,CN-2025-00016,SIGN_ERROR,2025-06,43200.0,,True,Correct sign of credit note; add interface validation (CN must be negative)
+EX-0033,JE0000412,CN-2025-00019,SIGN_ERROR,2025-06,408.34,,True,Correct sign of credit note; add interface validation (CN must be negative)
+EX-0034,JE0000449,CN-2025-00023,SIGN_ERROR,2025-06,1275.0,,True,Correct sign of credit note; add interface validation (CN must be negative)
+EX-0035,JE0000486,JE-MAN-0002,UNSUPPORTED_JE,2025-06,40000.0,,True,Reverse pending support; require documented approval for top-side journals
+EX-0036,JE0000487,INV-2025-000502,CUTOFF_IN,2025-07,3408.34,,True,Reclassify to the period the invoice belongs to (reverse here)
+EX-0037,JE0000583,INV-2025-000587,CUTOFF_OUT,2025-07,-3210.0,,True,Reclassify into this period (post here)
+EX-0038,,INV-2025-000586,MISSING_POSTING,2025-07,-3408.33,,True,Post the missing billing document; investigate interface failure
+EX-0039,JE0000583,INV-2025-000587,CUTOFF_IN,2025-08,3210.0,,True,Reclassify to the period the invoice belongs to (reverse here)
+EX-0040,JE0000680,INV-2025-000697,CUTOFF_IN,2025-08,11850.0,,True,Reclassify to the period the invoice belongs to (reverse here)
+EX-0041,JE0000682,INV-2025-000692,CUTOFF_OUT,2025-08,-278100.0,,True,Reclassify into this period (post here)
+EX-0042,JE0000591,INV-2025-000610,DUPLICATE,2025-08,41116.67,,True,Reverse the second posting; fix interface retry logic / add unique-document constraint
+EX-0043,JE0000640,INV-2025-000656,DUPLICATE,2025-08,19850.0,,True,Reverse the second posting; fix interface retry logic / add unique-document constraint
+EX-0044,JE0000610,INV-2025-000628,FX_ERROR,2025-08,-699.8,,True,Re-translate at the invoice-month rate; lock FX table to period
+EX-0045,JE0000624,INV-2025-000641,FX_ERROR,2025-08,-105.13,,True,Re-translate at the invoice-month rate; lock FX table to period
+EX-0046,JE0000665,INV-2025-000680,FX_ERROR,2025-08,-238.28,,True,Re-translate at the invoice-month rate; lock FX table to period
+EX-0047,JE0000681,JE-MAN-0003,UNSUPPORTED_JE,2025-08,18500.0,,True,Reverse pending support; require documented approval for top-side journals
+EX-0048,JE0000682,INV-2025-000692,CUTOFF_IN,2025-09,278100.0,,True,Reclassify to the period the invoice belongs to (reverse here)
+EX-0049,JE0000680,INV-2025-000697,CUTOFF_OUT,2025-09,-11850.0,,True,Reclassify into this period (post here)
+EX-0050,JE0000793,INV-2025-000785,CUTOFF_OUT,2025-09,-3583.34,,True,Reclassify into this period (post here)
+EX-0051,JE0000797,INV-2025-000786,CUTOFF_OUT,2025-09,-5230.0,,True,Reclassify into this period (post here)
+EX-0052,JE0000740,INV-2025-000746,DUPLICATE,2025-09,8370.0,,True,Reverse the second posting; fix interface retry logic / add unique-document constraint
+EX-0053,JE0000751,INV-2025-000756,DUPLICATE,2025-09,25175.0,,True,Reverse the second posting; fix interface retry logic / add unique-document constraint
+EX-0054,JE0000770,INV-2025-000775,FX_ERROR,2025-09,-377.49,,True,Re-translate at the invoice-month rate; lock FX table to period
+EX-0055,JE0000789,JE-MAN-0004,UNSUPPORTED_JE,2025-09,30000.0,,True,Reverse pending support; require documented approval for top-side journals
+EX-0056,JE0000793,INV-2025-000785,CUTOFF_IN,2025-10,3583.34,,True,Reclassify to the period the invoice belongs to (reverse here)
+EX-0057,JE0000797,INV-2025-000786,CUTOFF_IN,2025-10,5230.0,,True,Reclassify to the period the invoice belongs to (reverse here)
+EX-0058,JE0000894,INV-2025-000896,CUTOFF_IN,2025-10,18633.34,,True,Reclassify to the period the invoice belongs to (reverse here)
+EX-0059,JE0000817,INV-2025-000820,FX_ERROR,2025-10,49.4,,True,Re-translate at the invoice-month rate; lock FX table to period
+EX-0060,JE0000985,INV-2025-000980,CUTOFF_IN,2025-11,34983.34,,True,Reclassify to the period the invoice belongs to (reverse here)
+EX-0061,JE0000894,INV-2025-000896,CUTOFF_OUT,2025-11,-18633.34,,True,Reclassify into this period (post here)
+EX-0062,JE0000936,INV-2025-000933,FX_ERROR,2025-11,452.49,,True,Re-translate at the invoice-month rate; lock FX table to period
+EX-0063,JE0000906,CN-2025-00043,SIGN_ERROR,2025-11,3420.0,,True,Correct sign of credit note; add interface validation (CN must be negative)
+EX-0064,JE0000986,JE-MAN-0005,UNSUPPORTED_JE,2025-11,-12000.0,,True,Reverse pending support; require documented approval for top-side journals
+EX-0065,JE0000985,INV-2025-000980,CUTOFF_OUT,2025-12,-34983.34,,True,Reclassify into this period (post here)
+EX-0066,JE0001082,INV-2025-001063,CUTOFF_OUT,2025-12,-2025.0,,True,Reclassify into this period (post here)
+EX-0067,JE0001083,INV-2025-001066,CUTOFF_OUT,2025-12,-2083.33,,True,Reclassify into this period (post here)
+EX-0068,JE0001085,INV-2025-001069,CUTOFF_OUT,2025-12,-34983.34,,True,Reclassify into this period (post here)
+EX-0069,JE0001084,INV-2025-001070,CUTOFF_OUT,2025-12,-11850.01,,True,Reclassify into this period (post here)
+EX-0070,JE0001030,INV-2025-001020,DUPLICATE,2025-12,14800.0,,True,Reverse the second posting; fix interface retry logic / add unique-document constraint
+EX-0071,JE0001058,INV-2025-001044,DUPLICATE,2025-12,9583.33,,True,Reverse the second posting; fix interface retry logic / add unique-document constraint
+EX-0072,JE0001060,INV-2025-001046,FX_ERROR,2025-12,179.66,,True,Re-translate at the invoice-month rate; lock FX table to period
+EX-0073,JE0001055,CN-2025-00047,SIGN_ERROR,2025-12,12880.0,,True,Correct sign of credit note; add interface validation (CN must be negative)
+EX-0074,JE0001081,JE-MAN-0006,UNSUPPORTED_JE,2025-12,50000.0,,True,Reverse pending support; require documented approval for top-side journals
+EX-0075,JE0001082,INV-2025-001063,CUTOFF_IN,2026-01,2025.0,,False,Reclassify to the period the invoice belongs to (reverse here)
+EX-0076,JE0001083,INV-2025-001066,CUTOFF_IN,2026-01,2083.33,,False,Reclassify to the period the invoice belongs to (reverse here)
+EX-0077,JE0001085,INV-2025-001069,CUTOFF_IN,2026-01,34983.34,,False,Reclassify to the period the invoice belongs to (reverse here)
+EX-0078,JE0001084,INV-2025-001070,CUTOFF_IN,2026-01,11850.01,,False,Reclassify to the period the invoice belongs to (reverse here)
+EX-0079,JE0000163,INV-2025-000206,UNMAPPED_ACCOUNT,2025-03,0.0,Account 4999 is not in the chart of accounts,True,Remap to the correct revenue account; add account validation
+EX-0080,JE0000327,INV-2025-000358,UNMAPPED_ACCOUNT,2025-05,0.0,Account 4999 is not in the chart of accounts,True,Remap to the correct revenue account; add account validation
+EX-0081,JE0000619,INV-2025-000636,UNMAPPED_ACCOUNT,2025-08,0.0,Account 4999 is not in the chart of accounts,True,Remap to the correct revenue account; add account validation
+EX-0082,JE0001078,INV-2025-001065,UNMAPPED_ACCOUNT,2025-12,0.0,Account 4999 is not in the chart of accounts,True,Remap to the correct revenue account; add account validation
